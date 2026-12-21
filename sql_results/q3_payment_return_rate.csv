@@ -1,0 +1,8 @@
+payment_method,items,return_rate_pct
+Cash on Delivery,35857,16.95
+Debit Card,9873,12.41
+UPI,78508,12.39
+Credit Card,19514,12.12
+Wallet,5574,11.73
+Pay Later,4533,11.47
+EMI,2445,11.17
