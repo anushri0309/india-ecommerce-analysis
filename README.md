@@ -23,3 +23,4 @@ All checks were run in Python (pandas). Full log: `data_quality_report.xlsx`.
 | `sale_event` blanks (129,416) | Outside festival windows | No sale event — OK |
 | RTO orders (1,837) | ₹72,01,054 item_total, `is_returned=False` | Excluded from revenue analysis |
 
+> **Status:** Data cleaning and validation complete. SQL analysis and Power BI dashboard in progress.
