@@ -23,18 +23,3 @@ All checks were run in Python (pandas). Full log: `data_quality_report.xlsx`.
 | `sale_event` blanks (129,416) | Outside festival windows | No sale event — OK |
 | RTO orders (1,837) | ₹72,01,054 item_total, `is_returned=False` | Excluded from revenue analysis |
 
-## Key Findings
-1. [Fill in: return rate by category — which category is highest?]
-2. [Fill in: COD vs Prepaid return rate]
-3. [Fill in: late delivery vs return rate]
-4. [Fill in: revenue by city tier]
-
-## Recommendations
-1. [Based on finding 1]
-2. [Based on finding 2]
-3. [Based on finding 3]
-
-## Limitations
-- Synthetic dataset
-- No cost data → no profit calculation
-- RTO excluded from revenue; stated explicitly
