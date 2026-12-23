@@ -62,3 +62,6 @@ All checks were run in Python (pandas). Full log: `data_quality_report.xlsx`.
 4. **Category-specific size/fit support.** Fashion Women/Men and Footwear
    returns are likely size-related; add size guides, fit reviews, or
    free-exchange policies for these categories.
+
+## Dashboard Preview
+![Dashboard](dashboard_screenshot.png)
